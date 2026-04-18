@@ -17,16 +17,16 @@ const HEARTS = [
 const CONTENT = {
   couple: {
     badge:  "Valentine's Special",
-    line1:  "This Valentine's",
-    line2:  'Gift Comfort',
+    line1:  "Gift Them",
+    line2:  'Pure Comfort',
     sub:    'Discover curated gifts that speak the language of love',
     accent: '#fb7185',
     glow:   'rgba(225,29,72,0.15)',
   },
   single: {
     badge:  'Self Love Season',
-    line1:  'Be Your',
-    line2:  'Own Bae',
+    line1:  'You Deserve',
+    line2:  'The Best',
     sub:    "You don't need a plus-one. Treat yourself this season",
     accent: '#a78bfa',
     glow:   'rgba(124,58,237,0.15)',
@@ -164,19 +164,31 @@ export default function Hero({ mode, activeTab, setActiveTab, sidePad }) {
               {c.badge}
             </span>
 
-            {/* Heading */}
+            {/* Heading — Inter for line1, Dancing Script for accent line2 */}
             <h1
               style={{
-                fontSize: 'clamp(2.2rem, 5.5vw, 4.2rem)',
+                fontSize: 'clamp(2rem, 5vw, 3.8rem)',
                 fontWeight: 900,
-                lineHeight: 1.1,
+                lineHeight: 1.15,
                 color: '#fff',
-                letterSpacing: '-0.02em',
+                letterSpacing: '-0.01em',
                 margin: 0,
               }}
             >
               {c.line1}{' '}
-              <span style={{ color: c.accent }}>{c.line2}</span>
+              <span
+                style={{
+                  fontFamily: `'Dancing Script', cursive`,
+                  fontWeight: 700,
+                  color: c.accent,
+                  fontSize: 'clamp(2.6rem, 6.5vw, 5rem)',
+                  letterSpacing: '0.01em',
+                  display: 'block',
+                  lineHeight: 1.1,
+                }}
+              >
+                {c.line2}
+              </span>
             </h1>
 
             {/* Sub */}
